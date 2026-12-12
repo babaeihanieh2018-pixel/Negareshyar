@@ -52,12 +52,27 @@ export const metadata: Metadata = {
     siteName: 'نگارش یار',
     locale: 'fa_IR',
     type: 'website',
+    images: [
+      {
+        url: '/images/hero_3d_stage.webp',
+        width: 1037,
+        height: 921,
+        alt: 'سایت نگارش یار؛ سامانه نگارش نامه اداری، دادخواست، لایحه و کافی نت آنلاین',
+        type: 'image/webp',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'نگارش یار | سایت رسمی نگارش نامه اداری، دادخواست، لایحه و کافی نت آنلاین',
     description:
       'سایت نگارش یار؛ سامانه تخصصی نگارش نامه اداری، عریضه نویسی، تنظیم دادخواست، شکواییه، لایحه دفاعیه و کافی نت آنلاین.',
+    images: [
+      {
+        url: '/images/hero_3d_stage.webp',
+        alt: 'سایت نگارش یار؛ سامانه نگارش نامه اداری، دادخواست، لایحه و کافی نت آنلاین',
+      },
+    ],
   },
 };
 

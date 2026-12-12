@@ -98,7 +98,7 @@ export function Hero() {
               <div className="absolute inset-0 rounded-3xl bg-gradient-to-b from-[#E5C158]/15 via-transparent to-transparent blur-2xl opacity-60 -z-10 pointer-events-none" />
 
               <Image
-                src="/images/hero_3d_stage.jpg"
+                src="/images/hero_3d_stage.webp"
                 alt="سایت نگارش یار؛ سامانه نگارش نامه اداری، دادخواست، لایحه و کافی نت آنلاین"
                 width={1037}
                 height={921}
