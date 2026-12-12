@@ -38,7 +38,7 @@ List all completed tasks:
 * TASK-012: Pixel-Perfect Hero Implementation & Asset Integration
   - Recreated Hero section visually matching the single source of truth reference image with 95%+ precision
   - Deep luxury dark theme (`#070B15`) with ambient radial gold spotlights and golden glowing orbital rings
-  - Integrated high-resolution 3D Hero stage visual asset (`/images/hero_3d_stage.jpg`) rendered with Next.js optimized `<Image>` component
+  - Integrated high-resolution 3D Hero stage visual asset (`/images/hero_3d_stage.webp`) rendered with Next.js optimized `<Image>` component
   - Centered typography hierarchy: Title ("نگارش یار") in crisp bold white and Subtitle ("نگارش نامه اداری - عریضه نویسی - کافی نت آنلاین") in warm golden text
   - Primary CTA button: Solid gold gradient fill (`bg-gradient-to-r from-[#D4AF37] via-[#E5C158] to-[#D4AF37]`) with dark bold text and left arrow icon (`←`)
   - Secondary CTA button: Dark background with golden outline (`border border-[#E5C158]/60`) and warm gold text

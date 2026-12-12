@@ -45,9 +45,10 @@ export const metadata: Metadata = {
     locale: 'fa_IR',
     images: [
       {
-        url: 'https://www.negaresh-yar.ir/images/hero_3d_stage.jpg',
-        width: 1200,
-        height: 630,
+        url: 'https://www.negaresh-yar.ir/images/hero_3d_stage.webp',
+        width: 1037,
+        height: 921,
+        type: 'image/webp',
         alt: 'خدمات تخصصی حقوقی و اداری نگارش یار',
       },
     ],
@@ -57,7 +58,7 @@ export const metadata: Metadata = {
     title: 'تمامی خدمات نگارش یار | حقوقی، اداری، کافی نت آنلاین و AI',
     description:
       'تنظیم دادخواست، شکواییه، لایحه، نامه اداری، امور ثنا و سخا و کلیه خدمات اینترنتی کشور.',
-    images: ['https://www.negaresh-yar.ir/images/hero_3d_stage.jpg'],
+    images: ['https://www.negaresh-yar.ir/images/hero_3d_stage.webp'],
   },
 };
 
