@@ -2,6 +2,11 @@ import { MetadataRoute } from 'next';
 import { getPublishedArticles } from '@/lib/stores/articles-store';
 import { getPublishedSamples } from '@/lib/stores/samples-store';
 import { ALL_LAWYER_CITIES } from '@/data/lawyers/lawyer-referral-cities';
+import { ALL_KNOWLEDGE_ARTICLES } from '@/data/knowledge';
+
+const staticArticleModifiedAt = new Map(
+  ALL_KNOWLEDGE_ARTICLES.map((article) => [article.slug, article.dateModified] as const)
+);
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://www.negaresh-yar.ir';
@@ -107,7 +112,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Dynamic Knowledge article routes (only published articles from Single Source of Truth)
   const publishedArticles = await getPublishedArticles();
   const knowledgeRoutes = publishedArticles.map((art) => {
-    const updatedAt = art.updatedAt ? new Date(art.updatedAt) : undefined;
+    const databaseUpdatedAt = art.updatedAt ? new Date(art.updatedAt) : undefined;
+    const staticDate = staticArticleModifiedAt.get(art.slug);
+    const staticUpdatedAt = staticDate ? new Date(staticDate) : undefined;
+    const updatedAt =
+      staticUpdatedAt &&
+      !Number.isNaN(staticUpdatedAt.getTime()) &&
+      (!databaseUpdatedAt ||
+        Number.isNaN(databaseUpdatedAt.getTime()) ||
+        staticUpdatedAt > databaseUpdatedAt)
+        ? staticUpdatedAt
+        : databaseUpdatedAt;
+
     return {
       url: `${baseUrl}/knowledge/${art.slug}`,
       ...(updatedAt && !Number.isNaN(updatedAt.getTime())
