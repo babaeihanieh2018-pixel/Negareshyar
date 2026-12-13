@@ -6,6 +6,7 @@ export interface KnowledgeSection {
   paragraphs?: string[];
   content?: React.ReactNode;
   bulletPoints?: string[];
+  illustrations?: { src: string; alt: string; caption: string }[];
   calloutBox?: {
     type: 'info' | 'warning' | 'tip' | 'law';
     title: string;

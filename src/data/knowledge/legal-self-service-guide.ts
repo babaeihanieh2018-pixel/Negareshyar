@@ -198,9 +198,9 @@ export const legalSelfServiceGuideData: KnowledgeArticleData = {
       category: 'خدمات قضایی',
     },
     {
-      title: 'سامانه ابلاغ الکترونیک ثنا چیست؟',
+      title: 'مشاهده ابلاغیه ثنا در عدل ایران؛ راهنمای ورود و پیگیری',
       href: '/knowledge/what-is-e-notification',
-      desc: 'راهنمای ثبت‌نام و دریافت ابلاغیه‌های دادگستری آنلاین.',
+      desc: 'راهنمای ورود به سامانه ابلاغ، مشاهده ابلاغیه های جدید و قبلی و بررسی تاریخ و مهلت قانونی ابلاغ.',
       category: 'سامانه ثنا',
     },
     {

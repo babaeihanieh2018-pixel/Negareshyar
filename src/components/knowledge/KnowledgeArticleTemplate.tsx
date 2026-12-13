@@ -649,6 +649,19 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
                 </ul>
               )}
 
+              {section.illustrations && section.illustrations.length > 0 && (
+                <div className="grid grid-cols-1 gap-5 pt-3">
+                  {section.illustrations.map((illustration, index) => (
+                    <figure key={`${section.id}-illustration-${index}`} className="overflow-hidden rounded-xl border border-slate-700 bg-slate-950/60">
+                      <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-950">
+                        <Image src={illustration.src} alt={illustration.alt} width={1200} height={675} sizes="(max-width: 768px) 100vw, 760px" loading="lazy" className="h-full w-full object-contain" />
+                      </div>
+                      <figcaption className="px-4 py-3 text-xs md:text-sm leading-7 text-slate-200">{illustration.caption}</figcaption>
+                    </figure>
+                  ))}
+                </div>
+              )}
+
               {section.calloutBox && (
                 <div
                   className={`p-4 md:p-5 rounded-xl border text-xs md:text-sm my-4 ${

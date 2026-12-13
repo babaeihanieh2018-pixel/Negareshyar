@@ -195,9 +195,9 @@ export const onlineJudicialServicesGuideData: KnowledgeArticleData = {
       category: 'عدل ایران',
     },
     {
-      title: 'سامانه ابلاغ الکترونیک ثنا چیست؟',
+      title: 'مشاهده ابلاغیه ثنا در عدل ایران؛ راهنمای ورود و پیگیری',
       href: '/knowledge/what-is-e-notification',
-      desc: 'راهنمای ثبت نام و دریافت ابلاغیه های دادگستری آنلاین.',
+      desc: 'آموزش ورود به سامانه ابلاغ، مشاهده ابلاغیه های جدید و پیگیری سوابق ابلاغ در عدل ایران.',
       category: 'سامانه ثنا',
     },
     {
