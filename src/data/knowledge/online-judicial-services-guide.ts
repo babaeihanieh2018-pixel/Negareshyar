@@ -195,9 +195,9 @@ export const onlineJudicialServicesGuideData: KnowledgeArticleData = {
       category: 'عدل ایران',
     },
     {
-      title: 'مشاهده ابلاغیه ثنا در عدل ایران؛ راهنمای ورود و پیگیری',
+      title: 'مشاهده ابلاغیه ثنا در عدل ایران',
       href: '/knowledge/what-is-e-notification',
-      desc: 'آموزش ورود به سامانه ابلاغ، مشاهده ابلاغیه های جدید و پیگیری سوابق ابلاغ در عدل ایران.',
+      desc: 'مسیر ورود به کارتابل رسمی، مشاهده ابلاغیه های جدید و بررسی سوابق ابلاغ در سامانه ثنا.',
       category: 'سامانه ثنا',
     },
     {
