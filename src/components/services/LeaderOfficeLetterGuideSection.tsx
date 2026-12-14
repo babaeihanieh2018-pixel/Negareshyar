@@ -58,10 +58,29 @@ export function LeaderOfficeLetterGuideSection() {
           </div>
         </div>
 
+        <div id="leader-letter-pricing" className="bg-[#0D1424] border border-[#E5C158]/30 rounded-3xl p-6 sm:p-10 space-y-6 mb-8">
+          <div className="flex items-center gap-3">
+            <div className="w-10 h-10 rounded-xl bg-[#E5C158]/10 border border-[#E5C158]/30 flex items-center justify-center text-[#E5C158]"><Sparkles className="w-5 h-5" /></div>
+            <h3 className="text-xl sm:text-2xl font-black text-white">۴. هزینه تنظیم و نوشتن نامه به بیت رهبری</h3>
+          </div>
+          <div className="space-y-4 text-slate-300 text-sm sm:text-base leading-relaxed">
+            <p>هزینه تنظیم نامه به رهبر با توجه به پیچیدگی موضوع، حجم مدارک و میزان بررسی موردنیاز متفاوت است. مبلغ نهایی پیش از شروع کار به متقاضی اعلام می شود.</p>
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 rounded-2xl bg-[#070B15] border border-[#E5C158]/25 p-5">
+              <span className="text-slate-400 font-bold">شروع قیمت تنظیم نامه</span>
+              <strong className="text-[#E5C158] text-2xl sm:text-3xl">۵۰۰ هزار تومان</strong>
+            </div>
+            <p>اگر قصد سفارش نوشتن نامه به رهبر را دارید، می توانید موضوع و مدارک خود را ارسال کنید تا هزینه دقیق تنظیم متن مشخص شود.</p>
+            <p className="text-slate-400 text-xs sm:text-sm">قیمت نوشتن نامه به دفتر رهبر نیز بر اساس همین معیارها و پس از بررسی اطلاعات و مدارک تعیین می شود.</p>
+            <div className="pt-1">
+              <Link href="/request?service=leader-office-letter" className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#E5C158] text-[#070B15] font-black hover:bg-[#d4b045] transition-colors text-sm"><span>ثبت سفارش و برآورد هزینه</span><ArrowLeft className="w-4 h-4" /></Link>
+            </div>
+          </div>
+        </div>
+
         <div id="leader-letter-quality" className="bg-[#0D1424] border border-slate-800 rounded-3xl p-6 sm:p-10 space-y-6 mb-8">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-[#E5C158]/10 border border-[#E5C158]/30 flex items-center justify-center text-[#E5C158]"><AlertCircle className="w-5 h-5" /></div>
-            <h3 className="text-xl sm:text-2xl font-black text-white">۴. معیارهای یک نامه منسجم و قابل بررسی</h3>
+            <h3 className="text-xl sm:text-2xl font-black text-white">۵. معیارهای یک نامه منسجم و قابل بررسی</h3>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-300">
             <div className="p-4 rounded-2xl bg-[#070B15] border border-slate-800 space-y-2"><h4 className="font-bold text-white">موضوع دقیق و محدود</h4><p className="text-slate-400 leading-relaxed">عنوان نامه باید مسئله اصلی را نشان دهد و چند درخواست نامرتبط را در هم ادغام نکند.</p></div>
