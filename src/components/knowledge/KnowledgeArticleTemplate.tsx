@@ -29,6 +29,7 @@ import {
   ShieldAlert,
 } from 'lucide-react';
 import { KnowledgeArticleData } from '@/data/knowledge/types';
+import { trackContentInteraction } from '@/lib/analytics';
 import { ThreeServiceDiscovery } from '@/components/common/ThreeServiceDiscovery';
 import { PreferredSourceCTA } from '@/components/common/PreferredSourceCTA';
 import { CourthouseMapSection } from '@/components/lawyers/CourthouseMapSection';
@@ -236,7 +237,17 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
   const contextualNoticeLink = contextualNoticeLinks[data.slug];
 
   const toggleFaq = (idx: number) => {
-    setOpenFaq(openFaq === idx ? null : idx);
+    const willOpen = openFaq !== idx;
+    if (willOpen && data.slug === 'what-is-e-notification') {
+      const faq = data.faqs?.[idx];
+      trackContentInteraction({
+        event_name: 'faq_expand',
+        article_slug: data.slug,
+        content_title: faq?.q || faq?.question || '',
+        placement: 'faq',
+      });
+    }
+    setOpenFaq(willOpen ? idx : null);
   };
 
   const handleShare = () => {
@@ -505,6 +516,17 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
 
                 <a
                   href={data.officialPortalSection.officialUrl}
+                  onClick={() => {
+                    if (data.slug === 'what-is-e-notification') {
+                      trackContentInteraction({
+                        event_name: 'official_portal_click',
+                        article_slug: data.slug,
+                        destination_url: data.officialPortalSection?.officialUrl,
+                        content_title: data.officialPortalSection?.title || '',
+                        placement: 'official_portal_card',
+                      });
+                    }
+                  }}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm transition-all shadow-lg shadow-emerald-900/30 shrink-0 group"
@@ -985,6 +1007,17 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
             </p>
             <Link
               href={getSafeUrl(data.ctaPrimaryHref || '/request')}
+              onClick={() => {
+                if (data.slug === 'what-is-e-notification') {
+                  trackContentInteraction({
+                    event_name: 'notice_explainer_click',
+                    article_slug: data.slug,
+                    destination_url: data.ctaPrimaryHref || '/request',
+                    content_title: data.ctaTitle || '',
+                    placement: 'sidebar_cta',
+                  });
+                }
+              }}
               className="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-gradient-to-r from-[#E5C158] to-[#C59B27] text-[#070B15] font-black text-xs md:text-sm shadow-lg shadow-[#E5C158]/20 hover:brightness-110 transition-all"
             >
               <span>ثبت آنلاین سفارش</span>
@@ -1026,6 +1059,18 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
                   <Link
                     key={idx}
                     href={getSafeUrl(art.href)}
+                    onClick={() => {
+                      if (data.slug === 'what-is-e-notification') {
+                        const isAppealGuide = art.href.includes('how-to-appeal-court-decision');
+                        trackContentInteraction({
+                          event_name: isAppealGuide ? 'appeal_guide_click' : 'related_article_click',
+                          article_slug: data.slug,
+                          destination_url: art.href,
+                          content_title: art.title,
+                          placement: 'related_articles',
+                        });
+                      }
+                    }}
                     className="block p-3 rounded-xl bg-[#070B15] border border-slate-800/80 hover:border-[#E5C158]/40 transition-colors"
                   >
                     <div className="font-bold text-white hover:text-[#E5C158] transition-colors mb-1">
@@ -1096,6 +1141,17 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
               <Link
                 href={getSafeUrl(data.ctaPrimaryHref || '/request')}
+                onClick={() => {
+                  if (data.slug === 'what-is-e-notification') {
+                    trackContentInteraction({
+                      event_name: 'notice_explainer_click',
+                      article_slug: data.slug,
+                      destination_url: data.ctaPrimaryHref || '/request',
+                      content_title: data.ctaTitle || '',
+                      placement: 'article_footer_cta',
+                    });
+                  }
+                }}
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-gradient-to-r from-[#E5C158] to-[#C59B27] text-[#070B15] font-black text-sm md:text-base shadow-xl shadow-[#E5C158]/20 hover:brightness-110 transition-all"
               >
                 <span>{data.ctaPrimaryBtnText || 'ثبت آنلاین درخواست'}</span>

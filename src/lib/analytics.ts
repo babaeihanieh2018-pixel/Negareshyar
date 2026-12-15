@@ -158,6 +158,67 @@ export function trackLawyerConversion({
 }
 
 /**
+ * Tracks article interactions without classifying informational clicks as lawyer conversions.
+ * Dispatches to GA4, dataLayer, and the internal DOM event bus.
+ */
+export interface ContentInteractionEventParams {
+  event_name: 'official_portal_click' | 'notice_explainer_click' | 'appeal_guide_click' | 'related_article_click' | 'faq_expand';
+  article_slug: string;
+  destination_url?: string;
+  content_title?: string;
+  placement?: string;
+}
+
+export function trackContentInteraction({
+  event_name,
+  article_slug,
+  destination_url = '',
+  content_title = '',
+  placement = '',
+}: ContentInteractionEventParams): void {
+  if (typeof window === 'undefined') return;
+
+  const utm = captureAndGetUTMParams();
+  const eventParams = {
+    article_slug,
+    page_url: window.location.href,
+    destination_url,
+    content_title,
+    placement,
+    utm_source: utm.utm_source || 'organic',
+    utm_medium: utm.utm_medium || 'website',
+    utm_campaign: utm.utm_campaign || '',
+    utm_content: utm.utm_content || '',
+  };
+  const eventPayload = {
+    event: event_name,
+    ...eventParams,
+    timestamp: new Date().toISOString(),
+  };
+
+  try {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push(eventPayload);
+  } catch {
+    // dataLayer may be unavailable in restricted environments.
+  }
+
+  try {
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', event_name, eventParams);
+    }
+  } catch {
+    // Keep navigation working if analytics is unavailable.
+  }
+
+  try {
+    window.dispatchEvent(new CustomEvent('negaresh:content_interaction', { detail: eventPayload }));
+  } catch {
+    // Custom event is an optional internal signal.
+  }
+}
+
+/**
  * Helper to track phone call conversions
  */
 export function trackPhoneConversion({
