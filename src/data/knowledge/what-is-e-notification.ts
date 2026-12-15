@@ -9,7 +9,7 @@ export const whatIsENotificationData: KnowledgeArticleData = {
   heroSubtitle: 'راهنمای ورود امن به سامانه ابلاغ عدل ایران، مشاهده ابلاغیه های جدید و قبلی، بررسی تاریخ وصول و مهلت قانونی و رفع مشکل نمایش ابلاغیه در کارتابل ثنا.',
   readTime: '۱۴ دقیقه مطالعه',
   lastUpdated: '۱۴۰۵/۰۹/۲۴',
-  dateModified: '2026-12-15T01:06:06Z',
+  dateModified: '2026-12-15T01:10:07Z',
   heroTrustChips: [
     'ورود از درگاه رسمی عدل ایران',
     'تفاوت ثبت نام ثنا و سامانه ابلاغ',
@@ -446,7 +446,7 @@ export const whatIsENotificationData: KnowledgeArticleData = {
 };
 
 export const whatIsENotificationMetadata: Metadata = {
-  title: 'ابلاغیه ثنا؛ مشاهده در عدل ایران و مدت زمان | نگارش یار',
+  title: 'ابلاغیه ثنا؛ مشاهده در عدل ایران و مدت زمان',
   description: 'مشاهده ابلاغیه ثنا در عدل ایران؛ راهنمای ورود به سامانه ابلاغ، ابلاغیه های جدید و قبلی، رفع خطای کارتابل و تفاوت تاریخ وصول با مهلت قانونی.',
   keywords: [
     'ابلاغیه ثنا',
