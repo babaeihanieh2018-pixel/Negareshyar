@@ -51,7 +51,7 @@ export function BailToSuretyGuideSection() {
               در پرونده های کیفری، هنگامی که بازپرس یا دادیار برای متهم <strong>«قرار وثیقه»</strong> (تودیع سند مالکیت رسمی یا وجه نقد) صادر می کند و متهم یا بستگان او به دلیل عدم دسترسی به سند ملکی آزاد توان تودیع آن را ندارند، متهم روانه بازداشتگاه موقت یا زندان می شود.
             </p>
             <p>
-              <strong>«تبدیل وثیقه به کفالت» (Substitution of Bail with Surety)</strong> یک راهکار قانونی و رسمی است که به موجب آن، متهم یا وکیل او از مرجع قضایی تقاضا می کنند که به جای الزام به تودیع سند ملکی سنگین، <strong>«قرار کفالت»</strong> صادر شده و ضمانت شخص معتبر (نظیر کارمند رسمی دولت با فیش حقوقی یا کاسب با جواز کسب معتبر) پذیرفته شود تا متهم بلافاصله آزاد گردد.
+              <strong>«تغییر نوع تامین از وثیقه به کفالت»</strong> یک راهکار قانونی و رسمی است که به موجب آن، متهم یا وکیل او از مرجع قضایی تقاضا می کنند که به جای الزام به تودیع سند ملکی سنگین، <strong>«قرار کفالت»</strong> صادر شده و ضمانت شخص معتبر (نظیر کارمند رسمی دولت با فیش حقوقی یا کاسب با جواز کسب معتبر) پذیرفته شود تا در صورت موافقت مرجع قضایی و تکمیل تشریفات، امکان آزادی متهم فراهم شود.
             </p>
             <div className="p-4 rounded-xl bg-[#070B15] border border-amber-500/20 text-amber-200 text-xs sm:text-sm leading-relaxed">
               <strong>هدف قانون گذار از امکان تبدیل قرار:</strong> اصل بر برائت و آزادی متهم تا زمان صدور حکم قطعی است. هدف قرار تأمین صرفاً تضمین دسترسی به متهم و جبران ضرر احتمالی است، نه مجازات و حبس پیش از محاکمه. بنابراین اگر حضور متهم با معرفی کفیل معتبر تضمین شود، تبدیل وثیقه کاملاً منطبق با عدالت قضایی است.
@@ -130,7 +130,7 @@ export function BailToSuretyGuideSection() {
                 <h4>۳. معرفی کفیل معتبر و دارای ملائت</h4>
               </div>
               <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                معرفی شخص ضامنی که اعتبار مالی یا استخدامی وی (فیش حقوقی رسمی دولتی، حکم کارگزینی یا پروانه کسب فعال) توانایی پاسخگویی به وجه الکفاله را تضمین کند.
+                معرفی شخص ضامنی که اعتبار مالی یا استخدامی وی (فیش حقوقی رسمی دولتی، حکم کارگزینی یا پروانه کسب فعال) توانایی مالی کافی برای پاسخگویی به مبلغ وجه الکفاله داشته باشد.
               </p>
             </div>
 
@@ -255,7 +255,7 @@ export function BailToSuretyGuideSection() {
               <div className="space-y-1">
                 <h4 className="text-base font-bold text-white">صدور دستور آزادی متهم و رفع بازداشت</h4>
                 <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                  ارسال دستور آزادی فوری به زندان یا تحت نظرگاه و آزادی بدون معطلی متهم تا روز دادرسی نهایی.
+                  پس از قبولی کفالت، مرجع قضایی درباره رفع بازداشت و آزادی متهم تصمیم می گیرد.
                 </p>
               </div>
             </div>
@@ -313,7 +313,7 @@ export function BailToSuretyGuideSection() {
                 <tr>
                   <td className="p-3 font-bold text-emerald-400">وجه التزام با قول شرف</td>
                   <td className="p-3">تعهدنامه کتبی خود متهم بدون نیاز به ضامن یا واریز وجه</td>
-                  <td className="p-3 text-emerald-400 font-bold">فوری و آنی</td>
+                  <td className="p-3 text-emerald-400 font-bold">منوط به تصمیم شعبه</td>
                   <td className="p-3 text-emerald-400 font-bold">بسیار آسان</td>
                   <td className="p-3 text-slate-300">جرایم غیرعمدی، حوادث رانندگی، اختلافات خانوادگی و افراد موجه</td>
                 </tr>
@@ -373,7 +373,7 @@ export function BailToSuretyGuideSection() {
             <div className="p-4 rounded-xl bg-[#070B15] border border-slate-800 space-y-1">
               <h4 className="font-bold text-[#E5C158]">۲. تنظیم لایحه توسط نگارش یار</h4>
               <p className="text-slate-400">
-                نگارش فوری و استدلالی لایحه درخواست تبدیل قرار وثیقه به کفالت ظرف ۳ تا ۵ ساعت جهت تقدیم اضطراری به بازپرس.
+                پس از بررسی مدارک و تعیین دامنه کار، زمان آماده سازی متن به متقاضی اعلام می شود.
               </p>
             </div>
             <div className="p-4 rounded-xl bg-[#070B15] border border-slate-800 space-y-1">
@@ -398,7 +398,7 @@ export function BailToSuretyGuideSection() {
               href="/request?service=bail-to-surety"
               className="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-gradient-to-r from-[#D4AF37] via-[#E5C158] to-[#D4AF37] text-[#070B15] font-black text-sm shadow-lg shadow-[#E5C158]/20 hover:scale-105 transition-all flex items-center justify-center gap-2"
             >
-              <span>درخواست تنظیم فوری لایحه تبدیل وثیقه به کفالت</span>
+              <span>درخواست بررسی و تنظیم لایحه متناسب با پرونده</span>
               <ArrowLeft className="w-4 h-4" />
             </Link>
             <Link
@@ -409,6 +409,31 @@ export function BailToSuretyGuideSection() {
             </Link>
           </div>
         </div>
+        <section aria-labelledby="bail-surety-commercial-title" className="mb-10 rounded-3xl border border-[#E5C158]/30 bg-[#0D1424] p-6 sm:p-8 space-y-6">
+          <h2 id="bail-surety-commercial-title" className="text-2xl sm:text-3xl font-black text-white">هزینه و سفارش تنظیم لایحه تغییر نوع تامین به کفالت</h2>
+          <p className="text-sm leading-8 text-slate-300">این خدمت برای متقاضیانی است که متن اختصاصی و مستدل برای معرفی کفیل و درخواست تغییر نوع تامین نیاز دارند. پیش از اعلام هزینه، نوع قرار، مرحله رسیدگی، مبلغ وجه الکفاله و مدارک کفیل بررسی می شود؛ پذیرش کفیل و آزادی متهم در اختیار مرجع قضایی است.</p>
+          <div className="grid gap-4 md:grid-cols-2">
+            <div className="rounded-2xl border border-slate-700 bg-[#070B15] p-5 space-y-2">
+              <h3 className="text-lg font-bold text-[#E5C158]">هزینه تنظیم لایحه تبدیل وثیقه به کفالت</h3>
+              <p className="text-sm leading-7 text-slate-300">مبلغ خدمت بر اساس تعداد اسناد، وضعیت پرونده و میزان استدلال مورد نیاز تعیین می شود. پیش از شروع کار، دامنه کار و هزینه به صورت شفاف اعلام خواهد شد.</p>
+            </div>
+            <div className="rounded-2xl border border-slate-700 bg-[#070B15] p-5 space-y-2">
+              <h3 className="text-lg font-bold text-[#E5C158]">تبدیل قرار وثیقه به کفالت</h3>
+              <p className="text-sm leading-7 text-slate-300">در مرحله تحقیقات مقدماتی، اختیار تغییر قرار در چارچوب ماده ۲۴۳ بررسی می شود. پس از طرح پرونده در دادگاه، درخواست تخفیف تامین و پیشنهاد کفیل باید با مقررات ماده ۲۴۴ و وضعیت پرونده تطبیق داده شود.</p>
+            </div>
+            <div className="rounded-2xl border border-slate-700 bg-[#070B15] p-5 space-y-2">
+              <h3 className="text-lg font-bold text-[#E5C158]">قرار کفالت با فیش حقوقی</h3>
+              <p className="text-sm leading-7 text-slate-300">فیش حقوقی و حکم کارگزینی می توانند برای بررسی ملائت کفیل ارائه شوند؛ صرف ارائه آنها به معنای قبولی کفالت نیست. مرجع قضایی باید توان مالی و تعهدات کفیل را احراز کند.</p>
+            </div>
+            <div className="rounded-2xl border border-slate-700 bg-[#070B15] p-5 space-y-2">
+              <h3 className="text-lg font-bold text-[#E5C158]">قرار کفالت با پروانه کسب</h3>
+              <p className="text-sm leading-7 text-slate-300">پروانه کسب و مدارک مالی مرتبط می توانند در بررسی توان کفیل موثر باشند. اعتبار پروانه، فعالیت واقعی و توان پاسخگویی به وجه الکفاله باید بررسی شود.</p>
+            </div>
+          </div>
+          <h3 className="text-lg font-bold text-white">قیمت نگارش درخواست کفالت دادگاه</h3>
+          <p className="text-sm leading-8 text-slate-300">قیمت نهایی پس از دریافت تصویر قرار، مدارک متقاضی و کفیل و تعیین حجم مستندات اعلام می شود. این صفحه هیچ مبلغ ثابت یا زمان تحویل تضمین شده ای را بدون بررسی پرونده اعلام نمی کند.</p>
+        </section>
+
       </Container>
     </section>
   );

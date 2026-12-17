@@ -149,7 +149,7 @@ export function BailReductionGuideSection() {
               <Layers className="w-5 h-5" />
             </div>
             <h3 className="text-xl sm:text-2xl font-black text-white">
-              ۴. تفاوت تقلیل وثیقه با تبدیل وثیقه به کفالت
+              ۴. تفاوت تقلیل وثیقه با معرفی تامین جایگزین
             </h3>
           </div>
 
@@ -167,9 +167,9 @@ export function BailReductionGuideSection() {
               </div>
 
               <div className="p-5 rounded-2xl bg-[#070B15] border border-sky-500/30 space-y-2">
-                <h4 className="text-base font-bold text-sky-400">تبدیل وثیقه به کفالت</h4>
+                <h4 className="text-base font-bold text-sky-400">معرفی تامین جایگزین</h4>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  در این حالت، <strong>ماهیت قرار تأمین</strong> به طور کلی از وثیقه ملکی به <strong>قرار کفالت</strong> با معرفی ضامن معتبر (کارمند رسمی دارای فیش حقوقی یا کاسب دارای پروانه کسب فعال) تغییر می یابد. برای اطلاعات بیشتر صفحه <Link href="/services/bail-to-surety" className="text-[#E5C158] underline font-bold">تبدیل وثیقه به کفالت</Link> را ببینید.
+                  در این حالت، <strong>ماهیت قرار تأمین</strong> به طور کلی از وثیقه ملکی به <strong>قرار کفالت</strong> با معرفی ضامن معتبر (کارمند رسمی دارای فیش حقوقی یا کاسب دارای پروانه کسب فعال) تغییر می یابد. برای اطلاعات بیشتر صفحه <Link href="/services/bail-to-surety" className="text-[#E5C158] underline font-bold">معرفی تامین جایگزین</Link> را ببینید.
                 </p>
               </div>
             </div>
@@ -207,7 +207,7 @@ export function BailReductionGuideSection() {
                   <td className="p-3 font-bold text-amber-400">قرار وثیقه (سند ملکی / وجه نقد)</td>
                   <td className="p-3">سند رسمی تک برگ ۶ دانگ، نظریه کارشناس ثبتی یا فیش واریز نقدی</td>
                   <td className="p-3 text-red-400 font-bold">بسیار سنگین</td>
-                  <td className="p-3 text-red-400 font-bold">بازداشت فوری در زندان</td>
+                  <td className="p-3 text-red-400 font-bold">بازداشت تا تعیین تکلیف تامین</td>
                   <td className="p-3 text-emerald-400 font-bold">قابل بررسی در تحقیقات مقدماتی (ماده ۲۴۳)</td>
                 </tr>
                 <tr>
@@ -221,7 +221,7 @@ export function BailReductionGuideSection() {
                   <td className="p-3 font-bold text-emerald-400">وجه التزام با قول شرف</td>
                   <td className="p-3">تعهد کتبی و امضای شخص متهم بدون نیاز به ضامن یا سند</td>
                   <td className="p-3 text-emerald-400 font-bold">بسیار آسان</td>
-                  <td className="p-3 text-slate-300 font-medium">عدم بازداشت (آزادی فوری)</td>
+                  <td className="p-3 text-slate-300 font-medium">امکان آزادی پس از پذیرش تامین</td>
                   <td className="p-3 text-slate-400">خفیف ترین قرار مالی</td>
                 </tr>
                 <tr>
@@ -350,7 +350,7 @@ export function BailReductionGuideSection() {
                 ۴
               </span>
               <div className="space-y-1">
-                <h4 className="text-base font-bold text-white">تودیع تأمین تعدیل شده و آزادی فوری متهم</h4>
+                <h4 className="text-base font-bold text-white">تودیع تامین پذیرفته شده و بررسی دستور رفع بازداشت</h4>
                 <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
                   تودیع وثیقه با رقم جدید یا قبولی کفالت و صدور دستور رفع بازداشت و آزادی متهم به زندان یا تحت نظرگاه.
                 </p>
@@ -396,7 +396,7 @@ export function BailReductionGuideSection() {
             <div className="p-4 rounded-xl bg-[#070B15] border border-slate-800 space-y-1">
               <h4 className="font-bold text-[#E5C158]">۲. تنظیم لایحه توسط نگارش یار</h4>
               <p className="text-slate-400">
-                نگارش فوری و استدلالی درخواست تقلیل وثیقه یا تبدیل به کفالت ظرف ۳ تا ۵ ساعت جهت ارائه اضطراری به دادسرا با هزینه کاملاً منصفانه.
+                زمان آماده سازی و هزینه نگارش پس از بررسی مدارک، مرحله پرونده و دامنه کار به متقاضی اعلام می شود.
               </p>
             </div>
             <div className="p-4 rounded-xl bg-[#070B15] border border-slate-800 space-y-1">
@@ -421,7 +421,7 @@ export function BailReductionGuideSection() {
               href="/request?service=bail-reduction"
               className="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-gradient-to-r from-[#D4AF37] via-[#E5C158] to-[#D4AF37] text-[#070B15] font-black text-sm shadow-lg shadow-[#E5C158]/20 hover:scale-105 transition-all flex items-center justify-center gap-2"
             >
-              <span>درخواست تنظیم فوری لایحه تقلیل وثیقه</span>
+              <span>درخواست بررسی و نگارش لایحه تقلیل وثیقه</span>
               <ArrowLeft className="w-4 h-4" />
             </Link>
             <Link
@@ -432,6 +432,35 @@ export function BailReductionGuideSection() {
             </Link>
           </div>
         </div>
+        <section aria-labelledby="bail-reduction-commercial-title" className="mb-10 rounded-3xl border border-[#E5C158]/30 bg-[#0D1424] p-6 sm:p-8 space-y-6">
+          <h2 id="bail-reduction-commercial-title" className="text-2xl sm:text-3xl font-black text-white">هزینه و سفارش تنظیم لایحه تقلیل وثیقه</h2>
+          <p className="text-sm leading-8 text-slate-300">این خدمت برای بررسی پرونده و نگارش درخواست اختصاصی کاهش مبلغ یا تغییر تامین در حدود مقررات است. هزینه پس از مشاهده قرار، مرحله رسیدگی، مدارک مالی و ادله عدم تناسب اعلام می شود؛ تصمیم نهایی درباره پذیرش درخواست با مرجع قضایی است.</p>
+          <div className="grid gap-4 md:grid-cols-2">
+            <div className="rounded-2xl border border-slate-700 bg-[#070B15] p-5 space-y-2">
+              <h3 className="text-lg font-bold text-[#E5C158]">قرار وثیقه سنگین</h3>
+              <p className="text-sm leading-7 text-slate-300">برای بررسی سنگین بودن مبلغ، باید معیارهای ماده ۲۵۰، نوع اتهام، شدت مجازات، ادله، احتمال فرار یا مخفی شدن و وضعیت شخصی متهم سنجیده شود. صرف بالا بودن مبلغ، بدون تحلیل این عوامل، برای درخواست کاهش کافی نیست.</p>
+            </div>
+            <div className="rounded-2xl border border-slate-700 bg-[#070B15] p-5 space-y-2">
+              <h3 className="text-lg font-bold text-[#E5C158]">عجز از تودیع وثیقه یعنی چه</h3>
+              <p className="text-sm leading-7 text-slate-300">عجز از تودیع یعنی متهم با وجود صدور قرار، در عمل توان یا امکان معرفی وثیقه مورد قبول را ندارد. باید علت ناتوانی، مدارک مالی و پیشنهاد تامین متناسب بررسی شود؛ این وضعیت به تنهایی موجب کاهش خودکار مبلغ قرار نیست.</p>
+            </div>
+            <div className="rounded-2xl border border-slate-700 bg-[#070B15] p-5 space-y-2">
+              <h3 className="text-lg font-bold text-[#E5C158]">تبدیل قرار تامین کیفری</h3>
+              <p className="text-sm leading-7 text-slate-300">در تحقیقات مقدماتی، ماده ۲۴۳ اختیار تغییر مبلغ یا نوع قرار را برای بازپرس در حدود قانون پیش بینی می کند. پس از طرح پرونده در دادگاه، درخواست تخفیف تامین باید بر اساس ماده ۲۴۴ و مرحله دادرسی تنظیم شود.</p>
+            </div>
+            <div className="rounded-2xl border border-slate-700 bg-[#070B15] p-5 space-y-2">
+              <h3 className="text-lg font-bold text-[#E5C158]">هزینه تنظیم لایحه تقلیل وثیقه</h3>
+              <p className="text-sm leading-7 text-slate-300">هزینه بر اساس حجم مستندات، پیچیدگی پرونده و مرحله رسیدگی تعیین می شود. پیش از شروع کار، مبلغ و دامنه خدمات به صورت شفاف به متقاضی اعلام خواهد شد.</p>
+            </div>
+          </div>
+          <h3 className="text-lg font-bold text-white">قیمت نگارش درخواست کاهش مبلغ وثیقه</h3>
+          <p className="text-sm leading-8 text-slate-300">برای تعیین قیمت، تصویر قرار، مبلغ تامین، دلایل عدم تناسب و مدارک مالی لازم است. اعلام قیمت ثابت بدون بررسی این اطلاعات دقیق نیست.</p>
+          <h4 className="text-base font-bold text-white">تشدید قرار تامین کیفری توسط دادگاه</h4>
+          <p className="text-sm leading-8 text-slate-300">تشدید قرار، خواسته این خدمت نیست. این صفحه بر نگارش درخواست کاهش یا بررسی تغییر تامین از سوی متقاضی تمرکز دارد؛ تصمیم درباره افزایش یا کاهش قرار در اختیار مرجع قضایی و تابع مقررات پرونده است.</p>
+          <h4 className="text-base font-bold text-white">تشدید قرار تامین کیفری چیست</h4>
+          <p className="text-sm leading-8 text-slate-300">تشدید به معنای سنگین تر شدن تامین در چارچوب اختیار قانونی مرجع قضایی است. اگر موضوع پرونده اعتراض به تصمیم تشدید باشد، مدارک و متن همان تصمیم باید جداگانه بررسی شود و نباید درخواست کاهش وثیقه را با آن یکی دانست.</p>
+        </section>
+
       </Container>
     </section>
   );
