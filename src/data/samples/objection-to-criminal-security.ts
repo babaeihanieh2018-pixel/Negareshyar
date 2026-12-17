@@ -251,30 +251,10 @@ export const sampleObjectionToCriminalSecurityData: SampleLandingData = {
   ],
 
   relatedSamples: [
-    {
-      title: 'نمونه درخواست کاهش مبلغ قرار وثیقه',
-      href: '/samples/bail-reduction',
-      desc: 'برای تقاضای تقلیل مبلغ قرار، نه اعتراض به اصل قرار.',
-      badge: 'کاهش مبلغ',
-    },
-    {
-      title: 'نمونه لایحه تبدیل بازداشت موقت به وثیقه',
-      href: '/samples/detention-to-bail',
-      desc: 'برای درخواست تغییر قرار بازداشت موقت.',
-      badge: 'تبدیل بازداشت',
-    },
-    {
-      title: 'نمونه درخواست تبدیل وثیقه به کفالت',
-      href: '/samples/bail-to-surety',
-      desc: 'برای تغییر نوع قرار از وثیقه به کفالت.',
-      badge: 'تبدیل به کفالت',
-    },
-    {
-      title: 'نمونه درخواست تعویض مال یا سند وثیقه',
-      href: '/samples/bail-substitution',
-      desc: 'برای جایگزینی مال وثیقه؛ متفاوت از اعتراض به اصل قرار.',
-      badge: 'تعویض وثیقه',
-    },
+    { title: "الگوی درخواست کاهش مبلغ تامین", href: '/samples/bail-reduction', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
+    { title: "الگوی بررسی بازداشت موقت", href: '/samples/detention-to-bail', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
+    { title: "الگوی آماده معرفی کفیل", href: '/samples/bail-to-surety', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
+    { title: "الگوی نمونه تعویض مال ضمانت", href: '/samples/bail-substitution', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
   ],
 
   ctaTitle: 'سفارش تنظیم لایحه اعتراض به قرار تأمین کیفری و وثیقه سنگین',

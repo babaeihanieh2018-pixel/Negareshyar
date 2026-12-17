@@ -172,30 +172,10 @@ export const sampleBailAcceptanceRequestData: SampleLandingData = {
   ],
 
   relatedSamples: [
-    {
-      title: 'نمونه درخواست تعویض یا جایگزینی مال وثیقه',
-      href: '/samples/bail-substitution',
-      desc: 'برای جایگزینی سندی که قبلا به عنوان وثیقه معرفی شده است.',
-      badge: 'تعویض وثیقه',
-    },
-    {
-      title: 'نمونه لایحه تبدیل بازداشت موقت به وثیقه',
-      href: '/samples/detention-to-bail',
-      desc: 'برای وضعیتی که متهم تحت بازداشت موقت است و درخواست تغییر قرار مطرح می شود.',
-      badge: 'تبدیل بازداشت',
-    },
-    {
-      title: 'نمونه درخواست تبدیل وثیقه به کفالت',
-      href: '/samples/bail-to-surety',
-      desc: 'برای درخواست تغییر نوع قرار از وثیقه به کفالت.',
-      badge: 'تبدیل به کفالت',
-    },
-    {
-      title: 'نمونه درخواست انصراف کفیل و پس گرفتن ضمانت فیش حقوقی',
-      href: '/samples/bail-release-surety-request',
-      desc: 'برای موضوع فک تعهد ضامن فعلی؛ نه تودیع اولیه وثیقه.',
-      badge: 'فک تعهد ضامن',
-    },
+    { title: "الگوی نمونه تعویض مال ضمانت", href: '/samples/bail-substitution', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
+    { title: "الگوی بررسی بازداشت موقت", href: '/samples/detention-to-bail', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
+    { title: "الگوی آماده معرفی کفیل", href: '/samples/bail-to-surety', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
+    { title: "الگوی انصراف از تعهد کفالت", href: '/samples/bail-release-surety-request', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
   ],
 
   relatedArticles: [

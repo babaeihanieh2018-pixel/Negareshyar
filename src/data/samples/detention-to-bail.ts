@@ -185,36 +185,11 @@ export const sampleDetentionToBailData: SampleLandingData = {
   ],
 
   relatedSamples: [
-    {
-      title: 'نمونه درخواست تودیع اولیه وثیقه و ارزیابی ملک',
-      href: '/samples/bail-acceptance-request',
-      desc: 'برای معرفی سند و پیگیری ارزیابی وثیقه.',
-      badge: 'تودیع وثیقه',
-    },
-    {
-      title: 'نمونه درخواست تعویض یا جایگزینی مال وثیقه',
-      href: '/samples/bail-substitution',
-      desc: 'برای جایگزین کردن سند یا مال وثیقه موجود.',
-      badge: 'تعویض سند',
-    },
-    {
-      title: 'نمونه درخواست تبدیل وثیقه به کفالت',
-      href: '/samples/bail-to-surety',
-      desc: 'برای درخواست تغییر نوع قرار به کفالت.',
-      badge: 'تبدیل به کفالت',
-    },
-    {
-      title: 'نمونه درخواست کاهش مبلغ وثیقه',
-      href: '/samples/bail-reduction',
-      desc: 'برای تقاضای تقلیل مبلغ قرار وثیقه.',
-      badge: 'تخفیف وثیقه',
-    },
-    {
-      title: 'نمونه اعتراض به قرار تأمین کیفری',
-      href: '/samples/objection-to-criminal-security',
-      desc: 'برای بررسی مسیر اعتراض به اصل قرار در حدود قانونی.',
-      badge: 'اعتراض به قرار',
-    },
+    { title: "الگوی بررسی و پذیرش سند معرفی شده", href: '/samples/bail-acceptance-request', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
+    { title: "الگوی نمونه تعویض مال ضمانت", href: '/samples/bail-substitution', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
+    { title: "الگوی آماده معرفی کفیل", href: '/samples/bail-to-surety', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
+    { title: "الگوی درخواست کاهش مبلغ تامین", href: '/samples/bail-reduction', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
+    { title: "الگوی اعتراض به تصمیم تامین کیفری", href: '/samples/objection-to-criminal-security', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
   ],
 
   relatedArticles: [

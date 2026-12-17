@@ -205,30 +205,10 @@ export const sampleBailReleaseSuretyRequestData: SampleLandingData = {
   ],
 
   relatedSamples: [
-    {
-      title: 'نمونه درخواست معرفی کفیل با فیش حقوقی',
-      href: '/samples/bail-to-surety',
-      desc: 'برای معرفی کفیل جدید یا درخواست تبدیل قرار به کفالت؛ متفاوت از انصراف ضامن فعلی.',
-      badge: 'معرفی کفیل',
-    },
-    {
-      title: 'نمونه درخواست رفع بازداشت ثبتی سند پس از پایان پرونده',
-      href: '/samples/release-of-bail',
-      desc: 'برای پیگیری رفع اثر ثبتی وثیقه پس از تحقق سبب قانونی.',
-      badge: 'رفع بازداشت سند',
-    },
-    {
-      title: 'نمونه درخواست تودیع اولیه وثیقه و ارزیابی ملک',
-      href: '/samples/bail-acceptance-request',
-      desc: 'برای معرفی اولیه سند و پیگیری ارزیابی وثیقه.',
-      badge: 'تودیع وثیقه',
-    },
-    {
-      title: 'نمونه درخواست تعویض یا جایگزینی مال وثیقه',
-      href: '/samples/bail-substitution',
-      desc: 'برای جایگزینی سند یا مال وثیقه در جریان پرونده.',
-      badge: 'تعویض وثیقه',
-    },
+    { title: "الگوی آماده معرفی کفیل", href: '/samples/bail-to-surety', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
+    { title: "الگوی رفع اثر ثبتی از سند", href: '/samples/release-of-bail', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
+    { title: "الگوی بررسی و پذیرش سند معرفی شده", href: '/samples/bail-acceptance-request', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
+    { title: "الگوی نمونه تعویض مال ضمانت", href: '/samples/bail-substitution', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
   ],
 
   relatedArticles: [

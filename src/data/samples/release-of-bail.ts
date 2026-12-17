@@ -188,30 +188,10 @@ export const sampleReleaseOfBailData: SampleLandingData = {
   ],
 
   relatedSamples: [
-    {
-      title: 'الگوی پیگیری فک تعهد کفیل',
-      href: '/samples/bail-release-surety-request',
-      desc: 'برای پیگیری فک تعهد ضامن در جریان پرونده؛ متفاوت از رفع بازداشت ثبتی سند.',
-      badge: 'فک تعهد کفیل',
-    },
-    {
-      title: 'نمونه درخواست تعویض یا جایگزینی مال وثیقه',
-      href: '/samples/bail-substitution',
-      desc: 'برای جایگزین کردن سند یا مال وثیقه موجود.',
-      badge: 'تعویض وثیقه',
-    },
-    {
-      title: 'نمونه درخواست تودیع اولیه وثیقه و ارزیابی سند',
-      href: '/samples/bail-acceptance-request',
-      desc: 'برای معرفی اولیه وثیقه و پیگیری ارزیابی سند.',
-      badge: 'تودیع وثیقه',
-    },
-    {
-      title: 'نمونه درخواست تبدیل وثیقه به کفالت',
-      href: '/samples/bail-to-surety',
-      desc: 'برای درخواست تغییر نوع قرار از وثیقه به کفالت.',
-      badge: 'تبدیل به کفالت',
-    },
+    { title: "الگوی انصراف از تعهد کفالت", href: '/samples/bail-release-surety-request', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
+    { title: "الگوی نمونه تعویض مال ضمانت", href: '/samples/bail-substitution', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
+    { title: "الگوی بررسی و پذیرش سند معرفی شده", href: '/samples/bail-acceptance-request', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
+    { title: "الگوی آماده معرفی کفیل", href: '/samples/bail-to-surety', desc: "برای مشاهده ساختار و نکات متناسب با این وضعیت پرونده.", badge: 'نمونه مرتبط', },
   ],
 
   ctaTitle: 'پرونده شما مختومه شده و نیاز به آزادسازی سند دارید؟',
