@@ -426,7 +426,7 @@ export function BailToSuretyGuideSection() {
               <p className="text-sm leading-7 text-slate-300">فیش حقوقی و حکم کارگزینی می توانند برای بررسی ملائت کفیل ارائه شوند؛ صرف ارائه آنها به معنای قبولی کفالت نیست. مرجع قضایی باید توان مالی و تعهدات کفیل را احراز کند.</p>
             </div>
             <div className="rounded-2xl border border-slate-700 bg-[#070B15] p-5 space-y-2">
-              <h3 className="text-lg font-bold text-[#E5C158]">قرار کفالت با پروانه کسب</h3>
+              <h3 className="text-lg font-bold text-[#E5C158]">مدارک شغلی کفیل دارای پروانه کسب</h3>
               <p className="text-sm leading-7 text-slate-300">پروانه کسب و مدارک مالی مرتبط می توانند در بررسی توان کفیل موثر باشند. اعتبار پروانه، فعالیت واقعی و توان پاسخگویی به وجه الکفاله باید بررسی شود.</p>
             </div>
           </div>
