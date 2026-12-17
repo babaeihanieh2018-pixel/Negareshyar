@@ -17,6 +17,7 @@ import {
   ShieldCheck,
   FileCheck,
   Building2,
+  Scale,
 } from 'lucide-react';
 import { allSamplesList } from '@/data/samples';
 
@@ -197,7 +198,7 @@ export function SamplesPageClient() {
         {/* ---------------------------------------------------- */}
         {/* 2. PILLAR HUBS SPOTLIGHT */}
         {/* ---------------------------------------------------- */}
-        <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <section className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
           {/* Contracts Hub Card */}
           <Link
             href="/samples/contracts"
@@ -246,6 +247,32 @@ export function SamplesPageClient() {
             </div>
             <div className="pt-4 mt-4 border-t border-slate-800/80 flex items-center justify-between text-xs font-bold text-blue-400">
               <span>مشاهده الگوهای نامه‌های اداری</span>
+              <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
+            </div>
+          </Link>
+
+          {/* Bail and criminal security hub */}
+          <Link
+            href="/samples/bail"
+            className="p-6 rounded-3xl bg-gradient-to-br from-[#0C1425] via-slate-900 to-slate-950 border border-amber-500/30 hover:border-amber-400 transition-all duration-300 group shadow-xl hover:shadow-amber-500/10 flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <div className="flex items-center justify-between">
+                <span className="px-3 py-1 rounded-full bg-amber-500/10 text-amber-300 border border-amber-500/20 text-xs font-bold flex items-center gap-1.5">
+                  <Scale className="w-3.5 h-3.5" />
+                  <span>هاب تخصصی وثیقه</span>
+                </span>
+                <span className="text-xs text-slate-400 font-medium">۸ نمونه کاربردی</span>
+              </div>
+              <h3 className="text-lg sm:text-xl font-black text-white group-hover:text-amber-300 transition-colors">
+                بانک نمونه درخواست وثیقه و قرارهای تأمین کیفری
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                انتخاب نمونه مناسب برای تودیع و تعویض وثیقه، تبدیل به کفالت، کاهش مبلغ قرار، اعتراض و پیگیری فک تعهد یا رفع بازداشت سند.
+              </p>
+            </div>
+            <div className="pt-4 mt-4 border-t border-slate-800/80 flex items-center justify-between text-xs font-bold text-amber-300">
+              <span>انتخاب نمونه بر اساس وضعیت پرونده</span>
               <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
             </div>
           </Link>

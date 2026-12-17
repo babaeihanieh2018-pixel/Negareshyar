@@ -129,6 +129,13 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
     'قراردادها و توافق نامه ها',
   ]);
 
+  const bailCategories = new Set([
+    'وثیقه و قرارهای تامین',
+    'وثیقه و قرارهای تأمین',
+    'قرارهای تامین کیفری و بازداشت',
+    'قرارهای تأمین کیفری و بازداشت',
+  ]);
+
   const administrativeCategories = new Set([
     'نامه ها و عریضه های اداری',
     'نامهها و عریضههای اداری',
@@ -186,7 +193,7 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
     'دعاوی اداری و دیوان عدالت',
   ]);
 
-  const normalizedCategory = normalizeCategory(sample.category);
+  const normalizedCategory = normalizeCategory(sample.category || sample.categoryName);
 
   const canonicalUrl = `https://www.negaresh-yar.ir/samples/${sample.slug}`;
 
@@ -277,9 +284,13 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
         {
           '@type': 'ListItem',
           position: 3,
-          name: sample.category || 'درخواست های قضایی',
+          name: bailCategories.has(normalizedCategory)
+            ? 'نمونه های وثیقه'
+            : sample.category || sample.categoryName || 'درخواست های قضایی',
           item: contractCategories.has(normalizedCategory)
             ? 'https://www.negaresh-yar.ir/samples/contracts'
+            : bailCategories.has(normalizedCategory)
+            ? 'https://www.negaresh-yar.ir/samples/bail'
             : normalizedCategory && administrativeCategories.has(normalizedCategory)
             ? 'https://www.negaresh-yar.ir/samples/administrative-letters'
             : 'https://www.negaresh-yar.ir/samples',

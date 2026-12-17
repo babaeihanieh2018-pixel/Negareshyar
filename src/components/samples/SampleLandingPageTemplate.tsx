@@ -165,6 +165,13 @@ export function SampleLandingPageTemplate({ data }: { data: SampleLandingData })
       : data.categoryName && data.categoryName !== 'undefined'
       ? data.categoryName
       : 'درخواست‌های قضایی';
+  const normalizedCategoryName = categoryName.replace(/\s+/g, ' ').trim();
+  const isBailCategory = [
+    'وثیقه و قرارهای تأمین',
+    'وثیقه و قرارهای تامین',
+    'قرارهای تأمین کیفری و بازداشت',
+    'قرارهای تامین کیفری و بازداشت',
+  ].includes(normalizedCategoryName);
   const title = (data.title && data.title !== 'undefined') ? data.title : (data.h1Title && data.h1Title !== 'undefined') ? data.h1Title : 'نمونه سند حقوقی';
   const shortDescription = (data.shortDescription && data.shortDescription !== 'undefined') ? data.shortDescription : (data.heroSubtitle && data.heroSubtitle !== 'undefined') ? data.heroSubtitle : '';
   const excerpt =
@@ -264,7 +271,21 @@ export function SampleLandingPageTemplate({ data }: { data: SampleLandingData })
                 </Link>
               </li>
               <li className="text-slate-600">/</li>
-              <li className="text-[#E5C158] font-semibold">{categoryName}</li>
+              <li className="text-[#E5C158] font-semibold">
+                {isBailCategory ? (
+                  <Link href="/samples/bail" className="hover:text-white transition-colors">
+                    نمونه های وثیقه
+                  </Link>
+                ) : (
+                  categoryName
+                )}
+              </li>
+              {isBailCategory && (
+                <>
+                  <li className="text-slate-600">/</li>
+                  <li aria-current="page" className="text-white font-semibold">{title}</li>
+                </>
+              )}
             </ol>
           </nav>
 

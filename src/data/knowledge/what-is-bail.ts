@@ -153,45 +153,51 @@ export const whatIsBailData: KnowledgeArticleData = {
     {
       title: 'تنظیم لایحه تخفیف و تبدیل قرار وثیقه',
       href: '/services/bail-reduction',
-      desc: 'سفارش نگارش لایحه تعدیل قرار کیفری.',
+      desc: 'سفارش نگارش لایحه تعدیل قرار کیفری متناسب با پرونده.',
       badge: 'وثیقه',
     },
     {
-      title: 'تنظیم دادخواست اعسار',
-      href: '/services/insolvency-petition',
-      desc: 'تقاضای تقسیط و آزادی محکوم به.',
-      badge: 'اعسار',
+      title: 'تنظیم لایحه تبدیل وثیقه به کفالت',
+      href: '/services/bail-to-surety',
+      desc: 'سفارش تنظیم درخواست اختصاصی تبدیل نوع قرار به کفالت.',
+      badge: 'کفالت',
     },
   ],
 
   relatedSamples: [
     {
-      title: 'نمونه درخواست تبدیل وثیقه و فک بازداشت',
-      href: '/samples/bail-reduction',
-      desc: 'الگوی کامل تقاضای تخفیف قرار دادسرا.',
-      badge: 'نمونه کیفری',
+      title: 'بانک نمونه درخواست وثیقه و لوایح قرار تأمین کیفری',
+      href: '/samples/bail',
+      desc: 'انتخاب میان نمونه های تودیع، تعویض، تبدیل، تقلیل، اعتراض و فک وثیقه.',
+      badge: 'هاب نمونه های وثیقه',
     },
     {
-      title: 'نمونه دادخواست اعسار',
-      href: '/samples/insolvency',
-      desc: 'الگوی تقسیط بدهی حقوقی.',
-      badge: 'نمونه حقوقی',
+      title: 'نمونه درخواست تعویض یا جایگزینی مال وثیقه',
+      href: '/samples/bail-substitution',
+      desc: 'برای جایگزینی سند یا مال وثیقه موجود.',
+      badge: 'تعویض وثیقه',
+    },
+    {
+      title: 'نمونه درخواست تبدیل وثیقه به کفالت',
+      href: '/samples/bail-to-surety',
+      desc: 'برای درخواست تغییر نوع قرار به کفالت.',
+      badge: 'تبدیل به کفالت',
+    },
+    {
+      title: 'نمونه درخواست تخفیف مبلغ وثیقه',
+      href: '/samples/bail-reduction',
+      desc: 'برای درخواست تقلیل مبلغ قرار وثیقه.',
+      badge: 'تخفیف وثیقه',
+    },
+    {
+      title: 'نمونه درخواست رفع بازداشت سند وثیقه',
+      href: '/samples/release-of-bail',
+      desc: 'برای پیگیری رفع اثر ثبتی پس از تحقق سبب قانونی.',
+      badge: 'فک وثیقه',
     },
   ],
 
   relatedArticles: [
-    {
-      title: 'اعسار چیست و چگونه ثبت می شود؟',
-      href: '/knowledge/what-is-insolvency',
-      desc: 'راهنمای توقف جلب و تقسیط.',
-      category: 'اعسار، وثیقه و زندانیان',
-    },
-    {
-      title: 'تفاوت دادخواست و شکواییه',
-      href: '/knowledge/petition-vs-complaint',
-      desc: 'شناخت پرونده های کیفری دادسرا.',
-      category: 'دادخواست و دعاوی حقوقی',
-    },
   ],
 
   ctaTitle: 'سفارش نگارش لایحه تخفیف و تبدیل قرار وثیقه',
