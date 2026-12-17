@@ -47,50 +47,55 @@ export const metadata: Metadata = {
 };
 
 export default function SamplesHubPage() {
-  const breadcrumbSchema = {
+  const canonicalUrl = 'https://www.negaresh-yar.ir/samples';
+  const jsonLdGraph = {
     '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
+    '@graph': [
       {
-        '@type': 'ListItem',
-        position: 1,
-        name: 'صفحه اصلی',
-        item: 'https://www.negaresh-yar.ir',
+        '@type': 'Organization',
+        '@id': 'https://www.negaresh-yar.ir/#organization',
+        name: 'نگارش یار',
+        url: 'https://www.negaresh-yar.ir',
       },
       {
-        '@type': 'ListItem',
-        position: 2,
-        name: 'بانک نمونه اسناد حقوقی و اداری',
-        item: 'https://www.negaresh-yar.ir/samples',
+        '@type': 'WebSite',
+        '@id': 'https://www.negaresh-yar.ir/#website',
+        url: 'https://www.negaresh-yar.ir',
+        name: 'نگارش یار',
+        publisher: { '@id': 'https://www.negaresh-yar.ir/#organization' },
+      },
+      {
+        '@type': ['WebPage', 'CollectionPage'],
+        '@id': canonicalUrl,
+        url: canonicalUrl,
+        name: 'بانک جامع نمونه اسناد حقوقی، قضایی و اداری نگارش یار',
+        description: 'مجموعه نمونه اسناد حقوقی، قضایی و اداری همراه با راهنمای انتخاب و نگارش.',
+        isPartOf: { '@id': 'https://www.negaresh-yar.ir/#website' },
+        breadcrumb: { '@id': canonicalUrl + '#breadcrumb' },
+        hasPart: allSamplesList.map((sample) => ({
+          '@type': 'WebPage',
+          name: sample.title,
+          url: 'https://www.negaresh-yar.ir/samples/' + sample.slug,
+          description: sample.description,
+        })),
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': canonicalUrl + '#breadcrumb',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'صفحه اصلی', item: 'https://www.negaresh-yar.ir' },
+          { '@type': 'ListItem', position: 2, name: 'بانک نمونه اسناد حقوقی و اداری', item: canonicalUrl },
+        ],
       },
     ],
-  };
-
-  const collectionSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'CollectionPage',
-    name: 'بانک نمونه اسناد حقوقی، قضایی و اداری نگارش یار',
-    description: 'مجموعه کاملی از نمونه اسناد آماده حقوقی و اداری همراه با راهنمای نگارش و سوالات متداول.',
-    url: 'https://www.negaresh-yar.ir/samples',
-    hasPart: allSamplesList.map((sample) => ({
-      '@type': 'WebPage',
-      name: sample.title,
-      url: `https://www.negaresh-yar.ir/samples/${sample.slug}`,
-      description: sample.description,
-    })),
   };
 
   return (
     <>
       <Script
-        id="breadcrumb-schema-hub"
+        id="samples-hub-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
-      <Script
-        id="collection-schema-hub"
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdGraph) }}
       />
       <SamplesPageClient />
     </>
